@@ -26,7 +26,30 @@ conforme a figura abaixo:
 
 ### Relacionamentos
 
+Os relacionamentos de tutoria e de orientação devem ser criados na categoria imediatamente superior 
+à categoria que agrupa os cursos Moodle.
+
+Para que haja a correta identificação de cada tipo de relacionamento, isto é, de tutores 
+e de orientadores, uma etiqueta ("tag" do Moodle) deve identificar cada qual, conforme a 
+tabela abaixo:
+
+| Tipo de Relacionamento | TAG de identificação|
+| --- | --- |
+| Tutoria | grupo_tutoria |
+| Orientação | grupo_orientacao |
+
 ### Inscrição
+
+Cada curso Moodle pode ser configurado para o método de inscrição "Relationship  sync" 
+instalado pelo plugin "enrol/relationship", no caso do plugin ter sido instalado.
+
+Para cada curso Moodle pode ser inserido o método de incrição para manter sincronizado 
+o conjunto de inscritos conforme a definição dos relacionamentos. A figura abaixo 
+apresenta como o método de inscrição pode ser inserido, em um curso Moodle:
+
+![configuracao_metodo_inscricao](https://github.com/UFSC/moodle-report-unasus/wiki/configuracao_metodo_inscricao.png)
+
+
 
 ## Atividades
  
