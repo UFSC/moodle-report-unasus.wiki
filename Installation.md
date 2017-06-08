@@ -90,10 +90,10 @@ isto é, ficarão ocultas.
 
 ### Plugin enrol-relationship
 
-Este plugin auxilia na relização de diversas tarefas automatizdas na inscrição dos 
+Este plugin auxilia na realização de diversas tarefas automatizadas na inscrição dos 
 estudantes, tutores e orientadores nos cursos Moodle onde este método de inscrição 
 estiver habilitado.
  
-Assim que um novo membro do relacionamento for inserido, ele será incrito no curso.
+Assim que um novo membro do relacionamento for inserido, ele será inscrito no curso.
  
-Se um membro for removido do relacionamento, este mebro será desincrito do curso. 
+Se um membro for removido do relacionamento, este membro será desinscrito do curso. 
