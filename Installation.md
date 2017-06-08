@@ -1,5 +1,3 @@
-[Apresentação](Presentation)
-
 # Instalação
 
 Este plugin deve ser instalado em "report/unasus", juntamente com os
