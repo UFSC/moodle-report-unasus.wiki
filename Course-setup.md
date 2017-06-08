@@ -38,6 +38,8 @@ tabela abaixo:
 | Tutoria | grupo_tutoria |
 | Orientação | grupo_orientacao |
 
+Para maiores detalhes sobre a configuração dos relacionamentos veja: [Relacionamentos](https://github.com/UFSC/moodle-local-relationship/blob/master/README.md)
+
 ### Inscrição
 
 Cada curso Moodle pode ser configurado para o método de inscrição "Relationship  sync" 
@@ -49,7 +51,7 @@ apresenta como o método de inscrição pode ser inserido, em um curso Moodle:
 
 ![configuracao_metodo_inscricao](https://github.com/UFSC/moodle-report-unasus/wiki/configuracao_metodo_inscricao.png)
 
-
+Para maiores detalhes sobre a configuração do método de inscrição veja: [enrol-relationship](https://github.com/UFSC/moodle-enrol-relationship/wiki)
 
 ## Atividades
  
