@@ -46,10 +46,10 @@ Estes arquivos podem ser utilizados para a criação dos papéis. Para isso deve
 
     Painel / Administração do site / Usuários / Permissões / Definir papéis
 
-Nesta tela deve-se clicar no botão "Adicionar um novo papel"
+Nesta tela deve-se clicar no botão "**Adicionar um novo papel**"
 
-Na tela seguinte o arquivo xml informado com os dados do papel deve ser usado para alimentar 
-a configuração a ser inserida.
+Na tela seguinte o arquivo xml deve ser informado no campo **Usar papel predefinido** com os dados 
+do papel para alimentar a configuração do papel a ser inserida.
 
 
 
