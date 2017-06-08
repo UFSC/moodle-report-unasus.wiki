@@ -29,6 +29,6 @@ Caso o plugin "enrol/relationship" seja instalado, então ele deve estar habilit
 para poder ser utilizado no Moodle.
 
 Para habilitar o plugin o "Relationship sync" deve ser habilitado, clicando na imagem 
-da coluna "Habilitar", e deve ficar conforma a figura abaixo:
+da coluna "Habilitar", e deve ficar conforme a figura abaixo:
 
 ![configuracao_plugins_inscricao](https://github.com/UFSC/moodle-report-unasus/wiki/configuracao_plugins_inscricao.png)
