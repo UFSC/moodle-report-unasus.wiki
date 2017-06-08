@@ -32,3 +32,24 @@ Para habilitar o plugin o "Relationship sync" deve ser habilitado, clicando na i
 da coluna "Habilitar", e deve ficar conforme a figura abaixo:
 
 ![configuracao_plugins_inscricao](https://github.com/UFSC/moodle-report-unasus/wiki/configuracao_plugins_inscricao.png)
+
+## Plugin de configuração de grupo de tutoria e orientação (local-tutores)
+
+Deve-se adicionar os papéis de tutor e orientador na instalação do Moodle. 
+
+Os papéis previamente configurados podem ser encontrados em:
+
+* **Tutor**: https://github.com/UFSC/moodle-report-unasus/wiki/tutor.xml
+* **Orientador**: https://github.com/UFSC/moodle-report-unasus/wiki/orientador.xml
+
+Estes arquivos podem ser utilizados para a criação dos papéis. Para isso deve acessar o ítem de menu:
+
+    Painel / Administração do site / Usuários / Permissões / Definir papéis
+
+Nesta tela deve-se clicar no botão "Adicionar um novo papel"
+
+Na tela seguinte o arquivo xml informado com os dados do papel deve ser usado para alimentar 
+a configuração a ser inserida.
+
+
+
