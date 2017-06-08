@@ -24,6 +24,10 @@ conforme a figura abaixo:
 
 ![configuracao_curso](https://github.com/UFSC/moodle-report-unasus/wiki/configuracao_curso.png)
 
+### Relacionamentos
+
+### Inscrição
+
 ## Atividades
  
 As atividades devem ter duas características para os relatórios:
