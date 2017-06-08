@@ -33,7 +33,9 @@ da coluna "Habilitar", e deve ficar conforme a figura abaixo:
 
 ![configuracao_plugins_inscricao](https://github.com/UFSC/moodle-report-unasus/wiki/configuracao_plugins_inscricao.png)
 
-## Plugin de configuração de grupo de tutoria e orientação (local-tutores)
+## Plugin local-tutores
+
+### Configuração de grupo de tutoria e orientação
 
 Deve-se adicionar os papéis de tutor e orientador na instalação do Moodle. 
 
@@ -51,5 +53,18 @@ Nesta tela deve-se clicar no botão "**Adicionar um novo papel**"
 Na tela seguinte o arquivo xml deve ser informado no campo **Usar papel predefinido** com os dados 
 do papel para alimentar a configuração do papel a ser inserida.
 
+Após terem sido criados os papeis específicos de tutor e orientador, então deve-se configurar o "Grupo de Tutoria" e o "Grupo de Orientação", informando estes novos papeis.
+
+Estas configurações podem ser acessadas no bloco Administrativo:
+
+![configuracao_tutores1](https://github.com/UFSC/moodle-report-unasus/wiki/configuracao_tutores1.png)
+
+Na configuração do "Grupo de Tutoria" a configuração deve ficar conforme a figura abaixo:
+
+![configuracao_tutores2](https://github.com/UFSC/moodle-report-unasus/wiki/configuracao_tutores2.png)
+
+Na configuração do "Grupo de Orientação" a configuração deve ficar conforme a figura abaixo:
+
+![configuracao_tutores3](https://github.com/UFSC/moodle-report-unasus/wiki/configuracao_tutores3.png)
 
 
