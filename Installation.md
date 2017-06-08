@@ -42,7 +42,7 @@ relatórios de prazo possam ser considerados dentro ou fora do prazo de entrega 
 Para isso a opção de configuração da atividade “Conclusão da atividade no curso” deve ser 
 informada.
 
-Para maiores detalhes veja: [Configuração do curso e atividades](Course-setup#atividades)
+Para maiores detalhes veja: [Configuração do curso e atividades - Atividades](Course-setup#atividades)
 
 ### Livro de notas
 
