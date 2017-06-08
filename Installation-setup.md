@@ -7,7 +7,7 @@ do curso deve ser habilitada no Moodle, para isso deve-se alterar as
 configurações gerais do Moodle.
 
 As configurações que precisamos podem ser procuradas na ferramenta de busca 
-do Moodle, conforme a figura abaixo:
+do Moodle, conforme a figura abaixo: (enablecompletion)
 
 ![configuracao_geral_busca](https://github.com/UFSC/moodle-report-unasus/wiki/configuracao_geral_busca.png)
 
@@ -21,7 +21,7 @@ estatísticas do Moodle, para que os relatório de log dos tutores
 possam gerados corretamente.
 
 A palavra chave de busca e a configuração deve ficar conforme a 
-imagem a seguir:
+imagem a seguir: (enablestats)
 
 ![configuracao_geral_busca2](https://github.com/UFSC/moodle-report-unasus/wiki/configuracao_geral_busca2.png)
 
