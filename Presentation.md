@@ -21,7 +21,7 @@ Os relatórios são divididos para o seguinte público alvo:
 
 * **Orientadores**: Para acompanhar o andamento de seus estudantes; 
 * **Tutores**: Para acompanhar o andamento de seus estudantes; 
-* **Coordenadores**: Para acompanhar os tutores e seus estudantes.
+* **Coordenadores**: Para acompanhar os tutores, orientadores e seus estudantes.
 
 Os relatórios são diferenciados dos já existentes no Moodle, pelo fato de possuírem uma visão gerencial dos dados contidos no curso. Sendo que os relatórios fornecidos pelo Moodle apresentam informações operacionais.
 
@@ -39,7 +39,7 @@ Os dados dos outros tutores, e dos estudantes desses outros tutores, ficarão oc
 
 ### Visão do Coordenador
 
-O coordenador terá acesso a todos os tutores e seus estudantes.
+O coordenador terá acesso a todos os tutores, orientadores e seus estudantes.
 
 Tipos de Relatórios
 -------------------
