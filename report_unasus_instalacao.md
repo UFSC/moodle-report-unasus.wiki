@@ -39,15 +39,15 @@ Além disso, devem também possuir a data em que se espera concluir a atividade,
 
 As notas apresentadas em todos os relatórios do plugin seguirão conforme a definição do Livro de Notas. Isso inclui a forma em que a nota é apresentada, isto é, seu peso, sua escala entre outras definições que podem ser realizadas no livro de notas.
 
-As notas apresentadas em todos os relatórios do plugin serão as definidas nas atividades e não no livro de notas , isto é, caso uma nota seja sobreposta no livro de notas ela não será utilizada nos relatórios, mas sim a nota dada pelo tutor, ou pelo sistema no caso de avaliação automática, na própri atividade.  
+As notas apresentadas em todos os relatórios do plugin serão as definidas nas atividades e não no livro de notas , isto é, caso uma nota seja sobreposta no livro de notas ela não será utilizada nos relatórios, mas sim a nota dada pelo tutor, ou pelo sistema no caso de avaliação automática, na própria atividade.  
 
 ### Plugin report-config
 
 Este plugin auxilia em permitir apresentar ou ocultar as atividades de um curso Moodle. 
  
-Uma lista com todas as atividades de todos os módulos do curso Moodle serão apresentdas, para que possam ser selecionadas. 
+Uma lista com todas as atividades de todos os módulos do curso Moodle serão apresentadas, para que possam ser selecionadas. 
 
-As atividades selecionadas seão apesentadas nos relatórios do plugin de relatórios, enquanto as atividades não selecionadas serão desconsideradas durante a montagem, isto é, ficarão ocultas. 
+As atividades selecionadas serão apesentadas nos relatórios do plugin de relatórios, enquanto as atividades não selecionadas serão desconsideradas durante a montagem, isto é, ficarão ocultas. 
 
 ### Plugin de relacionamento (local/relationship)
 
