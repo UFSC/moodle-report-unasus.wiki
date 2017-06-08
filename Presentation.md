@@ -1,5 +1,3 @@
-[Instalação](Installation)
-
 # Apresentação
 
 Este plugin disponibiliza relatórios dentro dos Cursos Moodle (módulos), com uma visão gerencial para acompanhamento do andamento de um Curso Moodle, levando em conta o seu contexto de Turma e os relacionamentos entre tutores e estudantes.
