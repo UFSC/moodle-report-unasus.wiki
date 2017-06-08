@@ -29,7 +29,8 @@ conforme a figura abaixo:
 As atividades devem ter duas características para os relatórios:
 
 * Avaliação: com nota definida.
-* Conclusão: com acompanhamento de conclusão 
+* Conclusão: com acompanhamento de conclusão habilitado, com condições definidas e 
+com a data de conclusão habilitada e definida.
 
 Para que os dados de nota apareçam, as atividades definidas na lista acima deverão 
 ter a opção “Nota” definida em suas configurações, conforme é apresentado no 
