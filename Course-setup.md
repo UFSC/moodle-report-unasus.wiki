@@ -28,23 +28,19 @@ conforme a figura abaixo:
  
 As atividades devem ter duas características para os relatórios:
 
-* Avaliação: com nota definita.
-* Conclusão: 
+* Avaliação: com nota definida.
+* Conclusão: com acompanhamento de conclusão 
 
 Para que os dados de nota apareçam, as atividades definidas na lista acima deverão 
 ter a opção “Nota” definida em suas configurações, conforme é apresentado no 
 exemplo da abaixo.
+
+![configuracao_atividade_nota](https://github.com/UFSC/moodle-report-unasus/wiki/configuracao_atividade_nota.png)
 
 Além disso, devem também possuir a data em que se espera concluir a atividade, para 
 que possa ser considerada dentro ou fora do prazo de entrega nos relatórios. Para 
 isso a opção de configuração da atividade “Conclusão da atividade no curso” deve ser 
 informada, como é exemplificado na figura abaixo.
 
+![configuracao_atividade_conclusao](https://github.com/UFSC/moodle-report-unasus/wiki/configuracao_atividade_conclusao.png)
  
- esta atividade
-Atividades sem nota serão suprimidas.
-
-Além disso, devem também possuir a data em que se espera concluir a atividade, para que os 
-relatórios de prazo possam ser considerados dentro ou fora do prazo de entrega nos 
-relatórios. Para isso a opção de configuração da atividade “Conclusão da atividade no 
-curso” deve ser informada.
