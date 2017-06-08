@@ -42,3 +42,20 @@ Os dados dos outros tutores, e dos estudantes desses outros tutores, ficarão oc
 ### Visão do Coordenador
 
 O coordenador terá acesso a todos os tutores e seus estudantes.
+
+Tipos de Relatórios
+-------------------
+
+Os seguintes tipos de relatórios foram 
+
+* **Listas**: Apresentando lista de atividades por tutor, sendo que a lista varia 
+conforme o relatório.
+* **Sínteses**: Apresentando informações sintéticas, relativas aos alunos de cada tutor.
+* **Acompanhamentos**: Apresentando o andamento das atividades dos alunos e do trabalho dos 
+tutores.
+* **Boletim**: Acompanhamento das notas, utilizando os filtros disponíveis para facilitar 
+a seleção das informações.
+* **Uso do Sistema** (somente coordenação): Visa auxiliar a coordenação do curso no 
+acompanhamento da utilização das ferramentas pelos tutores.
+* **TCC**: Relativos aos dados da disciplina de Metodologia de Trabalho de Conclusão do 
+Curso, com enfoque ao TCC criado pelos estudantes com a supervisão dos orientadores.
