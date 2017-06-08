@@ -8,13 +8,14 @@ Exemplo de diretório raiz do Moodle:
 ```sh
 /home/deploy/moodle/
 ```
+No diretoório acima os comandos abaixo devem ser digitados:
 
 ```sh
 git submodule add https://github.com/UFSC/moodle-report-unasus.git report/unasus
 git submodule add https://github.com/UFSC/moodle-local-relationship.git local/relationship
 git submodule add https://github.com/UFSC/moodle-local-tutores.git local/tutores
 ``` 
-Plugin Opcional
+Plugin opcional
 
 ```sh
 git submodule add https://github.com/UFSC/moodle-local-report_config.git local/report_config
