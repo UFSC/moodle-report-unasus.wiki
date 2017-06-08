@@ -14,3 +14,29 @@ Estes relatórios somente monitoram as seguintes atividades:
 * "mod/lti" (Learning Tool Interoperability - external tool)
 * "mod/quiz" (Quiz)
 * "mod/scorm" (SCORM activity)
+
+Público alvo
+------------
+Os relatórios são divididos para o seguinte público alvo:
+
+* **Orientadores**: Para acompanhar o andamento de seus estudantes; 
+* **Tutores**: Para acompanhar o andamento de seus estudantes; 
+* **Coordenadores**: Para acompanhar os tutores e seus estudantes.
+
+Os relatórios são diferenciados dos já existentes no Moodle, pelo fato de possuírem uma visão gerencial dos dados contidos no curso. Sendo que os relatórios fornecidos pelo Moodle apresentam informações operacionais.
+
+### Visão do orientador
+
+O orientador poderá visualizar apenas os dados de seus estudantes, e de apenas dos relatório específicos da ferramenta de TCC, caso tenha sido instalada.
+
+Os dados dos outros orientadores, e dos estudantes desses outros orientadores, ficarão ocultos para o orientador que está acessando o Moodle.
+
+### Visão do tutor
+
+O tutor poderá visualizar apenas os dados de seus estudantes, e de apenas alguns relatórios.
+
+Os dados dos outros tutores, e dos estudantes desses outros tutores, ficarão ocultos para o tutor que está acessando o Moodle.
+
+### Visão do Coordenador
+
+O coordenador terá acesso a todos os tutores e seus estudantes.
