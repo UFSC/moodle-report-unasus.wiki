@@ -1,3 +1,5 @@
+# Configuração do Moodle
+
 ## Geral
 
 Para que os relatórios funcionem corretamente a completude das atividades do curso deve ser habilitada no Moodle, para isso deve-se alterar as configurações gerais do Moodle.
